@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Destination ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<p class="small">
+🏝 Destination
+</p>
+
+<h1>Maldives</h1>
+
+<p id="typing"></p>
+
+<button onclick="nextPage()">
+Continue ❤️
+</button>
+
+</div>
+
+<script>
+
+const message = `Recognize this place?
+
+I knew you would.
+
+It's your favourite place.
+
+I still remember.
+
+❤️`;
+
+let i = 0;
+
+function typeWriter(){
+
+if(i < message.length){
+
+document.getElementById("typing").innerHTML += message.charAt(i);
+
+i++;
+
+setTimeout(typeWriter,45);
+
+}
+
+}
+
+typeWriter();
+
+function nextPage(){
+
+document.body.classList.add("fade");
+
+setTimeout(function(){
+
+window.location.href="letter.html";
+
+},1200);
+
+}
+
+</script>
+
+</body>
+
+</html>

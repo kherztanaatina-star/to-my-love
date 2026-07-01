@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<p class="small">
+💌 A Little Letter
+</p>
+
+<h1>Dear Love ❤️</h1>
+
+<p id="typing"></p>
+
+<button onclick="ending()">
+One Last Page →
+</button>
+
+</div>
+
+<script>
+
+const message = `I know this isn't a plane ticket.
+
+But I wanted to make something special for you.
+
+Thank you for always making me smile.
+
+Thank you for believing in me.
+
+And thank you...
+
+for simply being you.
+
+❤️`;
+
+let i = 0;
+
+function typeWriter(){
+
+if(i < message.length){
+
+document.getElementById("typing").innerHTML += message.charAt(i);
+
+i++;
+
+setTimeout(typeWriter,40);
+
+}
+
+}
+
+typeWriter();
+
+function ending(){
+
+document.body.classList.add("fade");
+
+setTimeout(function(){
+
+window.location.href="ending.html";
+
+},1200);
+
+}
+
+</script>
+
+</body>
+
+</html>
